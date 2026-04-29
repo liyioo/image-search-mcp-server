@@ -1,0 +1,18 @@
+spring:
+  ai:
+    mcp:
+      server:
+        name: liyi-image-search-mcp-server
+        version: 0.0.1
+        type: SYNC
+        # stdio
+        stdio: true
+  # stdio
+  main:
+    web-application-type: none
+    banner-mode: off
+logging:
+  pattern:
+    console: OFF  # ← 必须关！stdio模式不能输出到控制台会干扰协议
+  file:
+    name: mcp-server.log  # 日志输出到文件
